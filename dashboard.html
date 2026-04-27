@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>WebGuard - Daily Privacy Report</title>
+    <link rel="stylesheet" href="dashboard-style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>🛡️ WebGuard Privacy Report</h1>
+            <p class="report-date" id="report-date">Today's Report</p>
+        </header>
+
+        <main class="dashboard-main">
+            <!-- Summary Stats -->
+            <section class="stats-grid">
+                <div class="stat-card stat-visits">
+                    <h3>Sites Analyzed</h3>
+                    <p class="stat-value" id="stat-visits">0</p>
+                </div>
+                <div class="stat-card stat-average">
+                    <h3>Avg Score</h3>
+                    <p class="stat-value" id="stat-average">--</p>
+                </div>
+                <div class="stat-card stat-risky">
+                    <h3>Risky Sites</h3>
+                    <p class="stat-value" id="stat-risky">0</p>
+                </div>
+                <div class="stat-card stat-security">
+                    <h3>Secure (HTTPS)</h3>
+                    <p class="stat-value" id="stat-secure">0/0</p>
+                </div>
+            </section>
+
+            <!-- Trackers & Cookies Summary -->
+            <section class="threat-summary">
+                <div class="threat-item">
+                    <span class="threat-label">Trackers:</span>
+                    <span class="threat-count" id="total-trackers">0</span>
+                </div>
+                <div class="threat-item">
+                    <span class="threat-label">Cookies:</span>
+                    <span class="threat-count" id="total-cookies">0</span>
+                </div>
+            </section>
+
+            <!-- 7-Day Trend Chart -->
+            <section class="chart-section">
+                <h2>Security Score Trend</h2>
+                <div class="chart-container" id="chart-container">
+                    <div class="chart-placeholder">Loading chart...</div>
+                </div>
+            </section>
+            <!-- Recent Analyses -->
+            <section class="recent-section">
+                <h2>Recent Site Analyses</h2>
+                <div class="recent-list" id="recent-list">
+                    <p class="loading">Loading recent analyses...</p>
+                </div>
+            </section>
+
+            <!-- Risk Distribution -->
+            <section class="risk-distribution">
+                <h2>Risk Distribution</h2>
+                <div class="risk-bars">
+                    <div class="risk-bar-item">
+                        <span class="risk-label">Low Risk</span>
+                        <div class="bar-container">
+                            <div class="bar low" id="bar-low"></div>
+                        </div>
+                        <span class="bar-count" id="count-low">0</span>
+                    </div>
+                    <div class="risk-bar-item">
+                        <span class="risk-label">Medium Risk</span>
+                        <div class="bar-container">
+                            <div class="bar medium" id="bar-medium"></div>
+                        </div>
+                        <span class="bar-count" id="count-medium">0</span>
+                    </div>
+                    <div class="risk-bar-item">
+                        <span class="risk-label">High Risk</span>
+                        <div class="bar-container">
+                            <div class="bar high" id="bar-high"></div>
+                        </div>
+                        <span class="bar-count" id="count-high">0</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recommendations -->
+            <section class="recommendations">
+                <h2>🔐 Privacy Tips</h2>
+                <ul>
+                    <li>✓ Use websites with HTTPS encryption</li>
+                    <li>✓ Review browser cookie settings</li>
+                    <li>✓ Use privacy-focused search engines</li>
+                    <li>✓ Install tracker blocking extensions</li>
+                    <li>✓ Disable third-party cookies</li>
+                    <li>✓ Review website privacy policies</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="dashboard-footer">
+            <p>WebGuard © 2026 - Your Privacy Guardian</p>
+            <div class="button-group">
+                <button class="btn-secondary" id="btn-clear">🗑️ Clear</button>
+                <button class="btn-primary" id="btn-export">📥 Export</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

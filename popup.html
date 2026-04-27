@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGuard - Security Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>/
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ WebGuard</h1>
+        </div>
+        
+        <div class="content">
+            <div id="score-container" class="score-container">
+                <div id="score" class="score-display">--</div>
+                <p class="score-label">Security Score</p>
+            </div>
+            
+            <div class="risk-container">
+                <div class="risk-badge" id="risk-level">Analyzing...</div>
+            </div>
+            
+            <ul class="stats" id="stats-list">
+                <li class="stat-item">
+                    <span class="stat-icon">🔒</span>
+                    <span class="stat-label">HTTPS:</span>
+                    <span class="stat-value" id="https-val">Checking...</span>
+                </li>
+                <li class="stat-item">
+                    <span class="stat-icon">🕵️</span>
+                    <span class="stat-label">Trackers:</span>
+                    <span class="stat-value" id="tracker-val">0</span>
+                </li>
+                <li class="stat-item">
+                    <span class="stat-icon">🍪</span>
+                    <span class="stat-label">Cookies:</span>
+                    <span class="stat-value" id="cookie-val">0</span>
+                </li>
+            </ul>
+            
+            <div class="description-container">
+                <p class="description" id="explanation">Analyzing this website's privacy and security...</p>
+            </div>
+            
+            <div class="button-section">
+                <button id="report-btn" class="btn btn-primary" title="View detailed daily privacy report">
+                    📊 Daily Report
+                </button>
+                <button id="refresh-btn" class="btn btn-secondary" title="Re-analyze current page">
+                    🔄 Refresh
+                </button>
+            </div>
+            
+            <div class="error-container" id="error-container">
+                <p class="error-message" id="error-message"></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
